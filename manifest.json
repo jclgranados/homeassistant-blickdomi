@@ -1,0 +1,14 @@
+{
+  "domain": "blickdomi",
+  "name": "BlickDomi Smart Blinds",
+  "version": "1.0.0",
+  "documentation": "https://www.mysmartwindow.com",
+  "issue_tracker": "https://github.com/yourusername/blickdomi/issues",
+  "requirements": [],
+  "codeowners": ["@yourusername"],
+  "iot_class": "cloud_push",
+  "integration_type": "device",
+  "config_flow": true,
+  "loggers": ["custom_components.blickdomi"],
+  "icon": "mdi:blinds"
+}

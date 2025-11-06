@@ -1,0 +1,45 @@
+{
+  "title": "BlickDomi",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurar BlickDomi",
+        "description": "Introduce tus credenciales para conectar con tu cuenta de SmartWindow.",
+        "data": {
+          "client_id": "ID de cliente (client_id)",
+          "client_secret": "Secreto de cliente (client_secret)",
+          "code": "Código de autorización",
+          "token_url": "URL de token",
+          "buildings_url": "URL de edificios"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No se pudo conectar con el servidor BlickDomi",
+      "invalid_auth": "Autenticación inválida",
+      "unknown": "Error desconocido"
+    },
+    "abort": {
+      "already_configured": "Esta cuenta ya está configurada"
+    }
+  },
+  "entity": {
+    "cover": {
+      "blickdomi": {
+        "name": "Persiana BlickDomi",
+        "state": {
+          "open": "Abierta",
+          "closed": "Cerrada"
+        }
+      }
+    }
+  },
+  "device_automation": {
+    "trigger_type": {
+      "open": "Persiana abierta",
+      "close": "Persiana cerrada",
+      "stop": "Persiana detenida"
+    }
+  }
+}
+

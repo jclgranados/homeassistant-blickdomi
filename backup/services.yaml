@@ -1,0 +1,43 @@
+open_cover:
+  name: Abrir persiana
+  description: Abre la persiana seleccionada de BlickDomi.
+  target:
+    entity:
+      domain: cover
+
+close_cover:
+  name: Cerrar persiana
+  description: Cierra la persiana seleccionada de BlickDomi.
+  target:
+    entity:
+      domain: cover
+
+stop_cover:
+  name: Detener persiana
+  description: Detiene el movimiento de la persiana seleccionada de BlickDomi.
+  target:
+    entity:
+      domain: cover
+
+calibrate_cover:
+  name: Calibrar persiana
+  description: Ajusta el tiempo de calibración de una persiana BlickDomi.
+  fields:
+    entity_id:
+      name: Entidad
+      description: La persiana que se desea calibrar.
+      required: true
+      selector:
+        entity:
+          domain: cover
+          integration: blickdomi
+    calibration_time:
+      name: Tiempo de calibración
+      description: Tiempo total (en segundos) que tarda la persiana en abrir o cerrar completamente.
+      required: true
+      selector:
+        number:
+          min: 5
+          max: 60
+          unit_of_measurement: s
+          mode: box
